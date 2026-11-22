@@ -1,0 +1,16 @@
+{
+  "phase": "blocked",
+  "reason": "finalization approval required; not retried",
+  "head_aliases": {
+    "head": "cycle_199",
+    "head_cycle": "cycle_199",
+    "last_cycle": "cycle_199"
+  },
+  "latest": "cycle_199",
+  "cycle_200_experiments": 0,
+  "cycle_200_sqlite": 0,
+  "official_report_exists": false,
+  "changed_existing": [],
+  "unexpected_new": [],
+  "stash_unchanged": true
+}

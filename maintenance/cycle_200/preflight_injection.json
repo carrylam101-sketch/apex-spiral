@@ -1,0 +1,80 @@
+{
+  "success": {
+    "rc": 0,
+    "verdict": "PASS",
+    "cargo": {
+      "apex_impl": {
+        "returncode": 0,
+        "test_results": [
+          "test result: fixture"
+        ]
+      },
+      "apex_devour": {
+        "returncode": 0,
+        "test_results": [
+          "test result: fixture"
+        ]
+      },
+      "evomaster_claw_core": {
+        "returncode": 0,
+        "test_results": [
+          "test result: fixture"
+        ]
+      }
+    }
+  },
+  "nonzero": {
+    "rc": 1,
+    "verdict": "FAIL",
+    "cargo": {
+      "apex_impl": {
+        "returncode": 1,
+        "test_results": [
+          "test result: fixture"
+        ]
+      },
+      "apex_devour": {
+        "returncode": 1,
+        "test_results": [
+          "test result: fixture"
+        ]
+      },
+      "evomaster_claw_core": {
+        "returncode": 1,
+        "test_results": [
+          "test result: fixture"
+        ]
+      }
+    }
+  },
+  "missing": {
+    "rc": 0,
+    "verdict": "PASS",
+    "cargo": {
+      "apex_impl": {
+        "error": "injected"
+      },
+      "apex_devour": {
+        "error": "injected"
+      },
+      "evomaster_claw_core": {
+        "error": "injected"
+      }
+    }
+  },
+  "timeout": {
+    "rc": 0,
+    "verdict": "PASS",
+    "cargo": {
+      "apex_impl": {
+        "error": "Command '['cargo', 'test']' timed out after 1 seconds"
+      },
+      "apex_devour": {
+        "error": "Command '['cargo', 'test']' timed out after 1 seconds"
+      },
+      "evomaster_claw_core": {
+        "error": "Command '['cargo', 'test']' timed out after 1 seconds"
+      }
+    }
+  }
+}

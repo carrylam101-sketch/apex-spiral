@@ -1,0 +1,9 @@
+{
+  "active_task": {
+    "phase": "blocked",
+    "what": "Weekly watch: runtime verified, registration not approved",
+    "key_files": [
+      "maintenance/cycle_200/blocked_report.json"
+    ]
+  }
+}
